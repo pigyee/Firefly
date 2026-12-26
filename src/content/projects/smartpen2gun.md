@@ -4,8 +4,7 @@ slug: smartpen2gun
 published: 2026-12-25
 draft: false
 description: "把词典笔变成一把枪的软件！3D 枪模、枪声、振动、抛壳、枪口焰、换弹动画，六种武器任你切换，Android 7.0+ 的词典笔就能玩。"
-# 有封面截图后取消下行注释（图片放 public/images/ 下，或改为完整 URL）
-# image: "images/smartpen2gun.avif"
+image: "http://pics.nqh.qzz.io/images/2026/12/4813ac94dc002da5691cd50342514841.png"
 status: "published"
 tags:
   - Android
