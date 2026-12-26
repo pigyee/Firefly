@@ -53,24 +53,11 @@ Kirisame 内置两个游戏引擎运行时：[Kirikinux2](https://github.com/Com
 
 目前只提供 x86_64 版本，其他架构需要自行编译。未来计划上架 Flathub。
 
-## 从源码构建
-
-在 Debian/Ubuntu 上：
-
-```sh
-./scripts/linux/install-deps-debian.sh
-./scripts/linux/build.sh -DCMAKE_BUILD_TYPE=Release
-./build/linux/bin/kirisame
-```
-
-构建脚本会自动下载 Cocos2d-x 3.17.2 等依赖，必要时还会编译一份私有的 FFmpeg 4.4.5。完整的构建选项、打包方法和测试说明见 [构建与打包](https://github.com/pigyee/Kirisame/blob/main/docs/building.md)。
-
 ## 文档
 
 - [构建与打包](https://github.com/pigyee/Kirisame/blob/main/docs/building.md)
 - [Linux 移植说明](https://github.com/pigyee/Kirisame/blob/main/docs/linux-port.md)：架构、启动流程、桌面界面、崩溃报告和环境变量
 - [插件](https://github.com/pigyee/Kirisame/blob/main/docs/plugins.md)：内置插件和脚本调试工具
-- [XP3 提取工具](https://github.com/pigyee/Kirisame/blob/main/tools/README.md)
 
 ## Star History
 
